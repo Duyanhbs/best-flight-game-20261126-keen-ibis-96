@@ -1,6 +1,6 @@
-[![made with make.fun](https://make.fun/badge/made-with-make-fun.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
-[![owner: Duyanhbs](https://make.fun/badge/owner/Duyanhbs.svg)](https://github.com/Duyanhbs)
-[![repo: best-flight-game-20261126-keen-ibis-96](https://make.fun/badge/repo/best-flight-game-20261126-keen-ibis-96.svg)](https://github.com/Duyanhbs/best-flight-game-20261126-keen-ibis-96)
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Duyanhbs/best-flight-game-20261126-keen-ibis-96/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Duyanhbs/best-flight-game-20261126-keen-ibis-96/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 
 # Island Courier — Chuyến bay quần đảo Việt Nam
 
